@@ -37,17 +37,23 @@ This bot provides a fast and effective way to deliver items to inaccessible plac
 ![image](https://user-images.githubusercontent.com/130481527/232811240-136f1077-3a2c-4383-84cd-2474334fb522.png)
 
 
+
+
 ## Acknowledgements(people who made project)
 
  - [Work by karanson on robot](https://github.com/karansoni1072002/Rope-Climbing-Bot)
  - [Neards project on bot](https://github.com/NERDS-PROJECTS/Rope-Climbing-Robot)
  - [Students form IIT made a Vertical bot](https://github.com/marsiitr/Rope-Climbing-Robot)
- - ..
+ 
+
+
 
 ### References 
 1. https://youtu.be/JxBWXOBbXFg  (Vertical walking robot)
 2. https://youtu.be/h0R1OUNKOWg  (Horizontal walking robot)
-3. 
+3. https://youtu.be/cE2-bED20BQ  (Inclined climbing robot)
+3. https://youtube.com/shorts/36Kgqxw2bQ4?feature=share (What is a infrared sensor in interface with arduino?)
+
 
 
  
@@ -56,17 +62,41 @@ Robot is planned to serve the following tasks:
 
 1. It can be used to carry weights or to drop weights from some height.
 
-2. When equipped with camera, the robot can be used for surveillence.
+2. When equipped with camera, the robot can be used for surveillance.
 
 3. When equipped with cleaners, it can be used to clean glasses of windows or walls.
 
 4. Robot can be used to take pictures or to make videos from different heights.
 
 
+
+
+## Mechanical and Electrical Aspects
+
+
+1. Balance: The robot needs to maintain its balance while walking on the rope. This requires a stable and robust mechanical structure that can support the weight of the robot and the payload.
+
+2. Gripping Mechanism: The robot needs to have a mechanism that can grip the rope and maintain its position while walking. This can be achieved using clamps or other gripping mechanisms.
+
+3. Actuation: The robot needs a mechanism for moving its legs and maintaining its position on the rope. This can be achieved using motors or other actuators.
+
+4. Power supply: The robot needs a reliable power supply that can provide enough energy to operate the motors and other components.
+
+5. Sensors: The robot needs sensors to detect the position and orientation of the rope or to detect the end of the rope.
+
+6. Safety: The robot needs to be designed with safety in mind. This includes incorporating safety features such as emergency stop buttons and failsafe mechanisms to prevent accidents.
+
+7. Size and weight: The robot needs to be compact and lightweight to be able to move on the rope without causing excessive strain on the rope or the robot's components.
+
+8. Communication: The robot may need to communicate with a remote control or a computer. You can use wireless communication protocols, such as Bluetooth or Wi-Fi, to establish a connection.
+
+9. LEDs: You may use LEDs to indicate the robot's status, such as power on/off, connection status, or error messages.
+
+10. Wiring and connectors: The robot's electrical components will need to be connected using wires and connectors. It is essential to ensure proper insulation, strain relief, and cable management to avoid shorts or mechanical stress.
+
 ## Team-3
 
 - [Prabhanjan V Sangam](https://github.com/Prabhanjan-V-Sangam)
-
 - [Vishal Deshpande](https://github.com/VMD-21)
 - [Sampreeta Koppad](https://github.com/SampreetaKoppad)
 - [Sameer Mansur](https://github.com/Sameer-Mansur)
