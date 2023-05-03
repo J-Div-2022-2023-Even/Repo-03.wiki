@@ -16,7 +16,7 @@
 - #### 4.4 GENERATED CONCEPTS ####
      [DESIGN 1:](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-1)
 
-     [DESIGN 2:]()
+     [DESIGN 2:](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-2)
 
      [DESIGN 3:]()
 
