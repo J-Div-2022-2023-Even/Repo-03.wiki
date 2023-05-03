@@ -14,7 +14,7 @@
 - [4.2 FUNCTION TREE](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/4.2-FUNCTION-TREE)
 - [4.3 MORPHOLOGICAL CHART](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/4.3-MORPHOLOGICAL-Chart)
 - #### 4.4 GENERATED CONCEPTS ####
-     [DESIGN 1:]()
+     [DESIGN 1:](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-1)
 
      [DESIGN 2:]()
 
