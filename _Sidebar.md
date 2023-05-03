@@ -20,9 +20,9 @@
 
      [DESIGN 3:](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-3)
 
-     [DESIGN 4:]()
+     [DESIGN 4:](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-4)
                 
-     [DESIGN 5:]()
+     [DESIGN 5:](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-5)
 
 ### 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE ###
 - ### [PUGH CHART](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/PUGH-CHART)
