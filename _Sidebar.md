@@ -30,7 +30,7 @@
 - [5.2 SELECTED DESIGN](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-2)
 - [5.3 PRODUCT ARCHITECTURE]()
 - [5.4 FUNCTION CLUSTERING](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/function-clustermm)
-- [5.5 INTERACTION BETWEEN SUBSYSTEMS]()
+- [5.5 INTERACTION BETWEEN SUBSYSTEMS](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Interactions)
 
 ### 6. VIRTUAL IMPLEMENTATION ###
 - [6.1 3D MODELING]()
