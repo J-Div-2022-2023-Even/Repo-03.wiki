@@ -2,11 +2,11 @@
 |----------|----------|----------|----------|
 | 1.   |  Safety        |    ++      |   It is compact and always holds good with the rope.     |
 |     |   Ease of use       |   -      |  It is not easy to use as the des        |
-|    |      Installation    |     --     |  Need to position the bot on the rope given space between wheels and bot is less .hence touger to install        |
-|    | Durability         |    ++      |          |
-|   |     Stability     |     ++     |          |
-| 2.   |     Safety      |    ++      |          |
-|     |     Ease of use     |    -      |          |
+|    |      Installation    |     --     |  Need to position the bot on the rope given space between wheels and bot is less .hence tougher to install        |
+|    | Durability         |    ++      |     Its dependent on simple mechanics hence probability of malfunctioning is less.     |
+|   |     Stability     |     ++     |   It will be stable throughout the movement of the bot.       |
+| 2.   |     Safety      |    ++      |     This design is strong enough to handle the weight.     |
+|     |     Ease of use     |    -      |     Robot can be deployed more quickly and efficiently allowing it to complete task faster.     |
 |   |    Installation      |     -     |          |
 |    |       Durability    |      ++    |          |
 |    |    Stability       |      ++    |          |
