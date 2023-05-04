@@ -10,6 +10,7 @@
 |   |    Installation      |     -     | Need to position the bot on the rope given space between wheels and bot is less          |
 |    |       Durability    |      ++    |     Its probability of malfunctioning is less and it can hold good for many days    |
 |    |    Stability       |      ++    |   This design is stable and balances the load.       |
+| 3. |                   |    Datum         |                                                      |
 | 4.  |   Safety        |       +   |     Chances are there ,that it bounces off the rope     |
 |    |     Ease of use     |       0   |   Usage is similar to that of Datum       |
 |    |    Installation       |     0     |       Uses same mechanism as Datum ,just placing over the bot   |
