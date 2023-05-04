@@ -1,5 +1,5 @@
 ## **Wiki Pages** ##
-- [Home](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki)
+-  [ Home ](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki)
 - ### [O.ED](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/0.ED) ###
 - ### [1. Team Information](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/01.TEAM-INFORMATION) ###
 - ### [2. GATHERING PERTINENT INFORMATION](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/2-Gathering-Pertinent-Information) ###
