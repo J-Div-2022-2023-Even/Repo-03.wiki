@@ -26,7 +26,7 @@
 
 ### 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE ###
 - ### [PUGH CHART](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/PUGH-CHART)
-- [5.1 JUSTIFICATIONS FOR SCORE GIVEN]()
+- [5.1 JUSTIFICATIONS FOR SCORE GIVEN](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Justification)
 - [5.2 SELECTED DESIGN](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-2)
 - [5.3 PRODUCT ARCHITECTURE]()
 - [5.4 FUNCTION CLUSTERING](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/function-clustermm)
