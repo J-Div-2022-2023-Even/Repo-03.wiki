@@ -2,7 +2,7 @@
 |----------|----------|----------|----------|
 | 1.   |  Safety        |    ++      |   It is compact and always holds good with the rope.     |
 |     |   Ease of use       |   -      |  It is not easy to use as the des        |
-|    |      Installation    |     --     |          |
+|    |      Installation    |     --     |  Need to position the bot on the rope given space between wheels and bot is less .hence touger to install        |
 |    | Durability         |    ++      |          |
 |   |     Stability     |     ++     |          |
 | 2.   |     Safety      |    ++      |          |
