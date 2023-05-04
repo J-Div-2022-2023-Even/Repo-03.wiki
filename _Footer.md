@@ -1,7 +1,7 @@
 | Design | Objectives | Scores allocated | Justification |
 |----------|----------|----------|----------|
 | 1.   |  Safety        |    ++      |   It is compact and always holds good with the rope.     |
-|     |   Ease of use       |   -      |  It is not easy to use as the des        |
+|     |   Ease of use       |   -      |  It is not easy to use as the design        |
 |    |      Installation    |     --     |  Need to position the bot on the rope given space between wheels and bot is less .hence tougher to install        |
 |    | Durability         |    ++      |     Its dependent on simple mechanics hence probability of malfunctioning is less.     |
 |   |     Stability     |     ++     |   It will be stable throughout the movement of the bot.       |
