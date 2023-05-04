@@ -29,7 +29,7 @@
 - [5.1 JUSTIFICATIONS FOR SCORE GIVEN]()
 - [5.2 SELECTED DESIGN](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-2)
 - [5.3 PRODUCT ARCHITECTURE]()
-- [5.4 FUNCTION CLUSTERING]()
+- [5.4 FUNCTION CLUSTERING](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/function-clustermm)
 - [5.5 INTERACTION BETWEEN SUBSYSTEMS]()
 
 ### 6. VIRTUAL IMPLEMENTATION ###
