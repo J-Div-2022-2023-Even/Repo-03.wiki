@@ -9,6 +9,6 @@
 | 5  | Bot should not slip off the rope | Travels to the endpoint of the rope in either direction|
 | 6  |  | Bot comes back to its original position after work is done|
 
-### Probelm definition
+## Probelm definition
 
  The functions required for the robot include controlling the speed and direction of the wheels, ensuring the bot stays level and does not tilt, detecting the endpoint using sensors, stopping and unloading the load, and reversing the wheel direction to travel back to A.
