@@ -8,18 +8,7 @@
 | 4  | The sensors need to identify if it is stopping for an object or endpoint of the rope |  Bot stops when it nears an object|
 | 5  | Bot should not slip off the rope | Travels to the endpoint of the rope in either direction|
 | 6  |  | Bot comes back to its original position after work is done|
- ### 1. Travel from A to B ###
-- Wheels need to move slowly.
-- The direction of the bot should be towards B.
-- The bot should not tilt.
 
-### 2. Stay at B  and drop the load ###
-- Stop at B.
-- Unload the load.
--  Set the bot ready to go to A.
-- Sensors need to detect the endpoint.
+### Probelm definition
 
-### 3. Travel back to A ###
-- Reverse the wheel direction.
--  Move towards A.
-- Should not slip while moving or tilt.
+ The functions required for the robot include controlling the speed and direction of the wheels, ensuring the bot stays level and does not tilt, detecting the endpoint using sensors, stopping and unloading the load, and reversing the wheel direction to travel back to A.
