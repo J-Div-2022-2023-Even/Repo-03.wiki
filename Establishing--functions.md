@@ -7,7 +7,7 @@
 | 3  | Bot should unload the load smoothly |   Bot drops a load when the command is given|
 | 4  | The sensors need to identify if it is stopping for an object or endpoint of the rope |  Bot stops when it nears an object|
 | 5  | Bot should not slip off the rope | Travels to the endpoint of the rope in either direction|
-| 3  |  | Bot comes back to its original position after work is done|
+| 6  |  | Bot comes back to its original position after work is done|
  ### 1. Travel from A to B ###
 - Wheels need to move slowly.
 - The direction of the bot should be towards B.
