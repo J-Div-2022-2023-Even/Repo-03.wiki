@@ -1,0 +1,3 @@
+Objective:
+
+Construct a robot that can travel steadily on an inclined rope, carry a load, and automatically stop when it reaches the end of the ropeway. The robot should be made of durable materials that are light in weight, be compact, and weigh less than 2 kg. It should use DC motors/stepper motors for locomotion and be powered by a small-size battery. The project should be completed within 15 weeks and cost no more than 4,000 rupees altogether.
