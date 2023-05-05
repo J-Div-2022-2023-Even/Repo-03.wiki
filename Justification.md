@@ -26,3 +26,8 @@
 |   |      Durability     |       -   |       its not durable   |
 |    |       Stability    |       -   |    its less stable      |
 |   |          |          |          |
+| 6.  |   Safety        |       ++   |     Design ensures that it is strong enough to handle weight    |
+|    |     Ease of use     |       +  |   Robot can be deployed more quickly and efficiently       |
+|    |    Installation       |     -    |    need to the on the rope given space between the wheels and bot which is less   |
+|   |      Durability    |        ++  |      Probability of malfunctioning is less and it can hold good for many days  |
+|   |      Stability     |        ++  |    This design is stable and balances the load.      |
