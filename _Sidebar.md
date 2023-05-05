@@ -14,6 +14,7 @@
 - [1. Team Information](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/01.TEAM-INFORMATION) 
 - [2. GATHERING PERTINENT INFORMATION](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/2-Gathering-Pertinent-Information) 
 
+
 - <details>
   <summary> 3. PROBLEM DEFINITION </summary>
 
@@ -25,6 +26,7 @@
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/function-defintion">3.5 ESTABLISH FUNCTIONS</a></li>
   </ul>
 </details>
+
 
 ### ###
 - <details>
