@@ -1,10 +1,21 @@
+.sidebar-details ul {
+  font-size: 18px;
+}
+<details>
+  <summary>Page 2</summary>
+
+  <ul style="font-size:20 px;">
+    <li><a href="page2.md">Page 2</a></li>
+    <li><a href="page2-subpage1.md">Sub-page 1</a></li>
+    <li><a href="page2-subpage2.md">Sub-page 2</a></li>
+  </ul>
+</details>
+
 ## **Wiki Pages** ##
-* [Home](home.md)
-* [Page 1](page1.md)
-* [Page 2](page2.md)
-  * [Sub-page 1](page2-subpage1.md)
-  * [Sub-page 2](page2-subpage2.md)
-* [Page 3](page3.md)
+
+
+
+
 
 
 -  [ Home ](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki)
