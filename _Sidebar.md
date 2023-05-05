@@ -6,8 +6,8 @@
 ### 3. PROBLEM DEFINITION ###
 - [3.1 PROBLEM DEFINATION](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/3.1-PROBLEM-DEFINATION)
 - [3.2 BASIC SURVEY AND REQUIREMENTS](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/3.2-BASIC-SURVEY-AND-REQUIREMENTS)
-- [3.3 IDENTIFYING CLIENT'S OBJECTIVES](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/0.ED) 
-- [3.4 IDENTIFY CONSTRAINTS](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/0.ED) 
+- [3.3 IDENTIFYING CLIENT'S OBJECTIVES](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/objective) 
+- [3.4 IDENTIFY CONSTRAINTS](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Constraints) 
 - [3.5 ESTABLISH FUNCTIONS](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/function-defintion)
 ### 4. CONCEPT GENERATION ###
 - [4.1 ESTABLISHING FUNCTIONS](https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Establish-functions)
