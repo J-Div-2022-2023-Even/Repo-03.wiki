@@ -44,6 +44,7 @@
                <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-3">DESIGN 3:</a></li>
                 <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-4">DESIGN 4:</a></li>
                 <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-5">DESIGN 5:</a></li>
+                <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/design-6">DESIGN 6:</a></li>
 </details>
 </ul>
   </ul>
