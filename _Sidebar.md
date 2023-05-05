@@ -23,7 +23,7 @@
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/3.2-BASIC-SURVEY-AND-REQUIREMENTS">3.2 BASIC SURVEY AND REQUIREMENTS 1</a></li>
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Establishing--functions">3.3 PROBLEM DEFINITION 1.1 </a></li>
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Constraints">3.4 PROBLEM DEFINITION 1.2 </a></li>
-    <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/function-defintion">3.5 PROBLEM DEFINITION 1.3 </a></li>
+    <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Objective-defintion">3.5 PROBLEM DEFINITION 1.3 </a></li>
   </ul>
 </details>
 
