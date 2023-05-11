@@ -31,6 +31,6 @@
 
 |  SUBSYSTEM 4  | subsystem 2 | subsystem 3| subsystem 1 |
 | ------------- | ------------- | ------------- | ------------- |
-|Spatial |  |.. |..|
-|Data |  .|.. |..|
-|Material |  .|.. |..|
+|Spatial |No  | |..|
+|Data | No.|.. |..|
+|Material | No|.. |..|
