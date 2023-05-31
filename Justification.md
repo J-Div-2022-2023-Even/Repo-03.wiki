@@ -25,7 +25,6 @@
 |   |     Installation     |      0    |      the installation  is same as datum    |
 |   |      Durability     |       -   |       its not durable   |
 |    |       Stability    |       -   |    its less stable      |
-|   |          |          |          |
 | 6.  |   Safety        |       ++   |     Design ensures that it is strong enough to handle weight    |
 |    |     Ease of use     |       +  |   Robot can be deployed more quickly and efficiently       |
 |    |    Installation       |     -    |    need to the on the rope given space between the wheels and bot which is less   |
