@@ -3,6 +3,8 @@ CIRCUIT DIAGRAM [MAIN]
 ![Screenshot (9)](https://github.com/J-Div-2022-2023-Even/Repo-03/assets/130582393/d2f1d706-9261-4c88-8892-df5c99d3e4a3)
 
 
+
+
 CIRCUIT DIAGRAM [SUBSYSTEM - DROPPING AND LOADING MECHANISM]
 
 ![Screenshot (10)](https://github.com/J-Div-2022-2023-Even/Repo-03/assets/130582393/6dd9c058-9167-4adb-86e9-d3e5fe3d2caa)
