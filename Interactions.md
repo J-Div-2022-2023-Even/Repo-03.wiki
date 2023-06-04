@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | 1  | Dropping and Loading Mechanism  |
 | 2  | Gears and wheel Mechanism |
-| 3 | Objection Detection Mechanism |
+| 3 | Objection Detection and Movement Mechanism |
 
 ### Interaction Details
 
