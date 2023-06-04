@@ -1,36 +1,30 @@
 ### Subsystem list
 | Sl.No | Subsystem |
 | ------------- | ------------- |
-| 1  | Moment of bot  |
-| 2  | Contact with rope |
-| 3 | Placing load |
-| 4  | Detection of object |
+| 1  | Dropping and Loading Mechanism  |
+| 2  | Gears and wheel Mechanism |
+| 3 | Objection Detection Mechanism |
 
 ### Interaction Details
 
-|  SUBSYSTEM 1  | subsystem 2 | subsystem 3| subsystem 4 |
-| ------------- | ------------- | ------------- | ------------- |
-|Spatial | Yes | Yes |No|
-|Data |  No |No |Yes|
-|Material |  Yes| Yes | No|
+|  SUBSYSTEM 1  | subsystem 2 | subsystem 3| 
+| ------------- | ------------- | ------------- | 
+|Spatial | Yes | Yes |
+|Data |  No |No |
+|Material |  Yes| Yes | 
 
 
-|  SUBSYSTEM 2  | subsystem 1 | subsystem 3| subsystem 4 |
-| ------------- | ------------- | ------------- | ------------- |
-|Spatial |  Yes|No |No|
-|Data |  No|No |No|
-|Material |  Yes|No |No|
+|  SUBSYSTEM 2  | subsystem 1 | subsystem 3| 
+| ------------- | ------------- | ------------- | 
+|Spatial |  Yes|No |
+|Data |  No|No |
+|Material |  Yes|No |
 
 
-|  SUBSYSTEM 3  | subsystem 2 | subsystem 1| subsystem 4 |
-| ------------- | ------------- | ------------- | ------------- |
-|Spatial |  No| Yes|No|
-|Data |  No|No |No|
-|Material |  No | |..|
+|  SUBSYSTEM 3  | subsystem 2 | subsystem 1| 
+| ------------- | ------------- | ------------- |
+|Spatial |  No| Yes|
+|Data |  No|No |
+|Material |  No | |
 
 
-|  SUBSYSTEM 4  | subsystem 2 | subsystem 3| subsystem 1 |
-| ------------- | ------------- | ------------- | ------------- |
-|Spatial |No  |No |Yes|
-|Data | No.|Yes |No|
-|Material | No|No |No|
