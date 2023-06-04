@@ -12,3 +12,8 @@ GRIPPING AND GEAR MECHANISM:
 OBJECT DETECTION MECHANISM:
 
 ![OBECT DETECTION](https://github.com/J-Div-2022-2023-Even/Repo-03/assets/130624039/ad0c23a6-9cba-47dc-b6e3-bd3217b51e6b)
+
+OVERALL FLOWCHART:
+
+
+![pbn1](https://github.com/J-Div-2022-2023-Even/Repo-03/assets/130624039/28f71188-e820-451c-ad14-48eac58d571b)
