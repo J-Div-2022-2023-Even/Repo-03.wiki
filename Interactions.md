@@ -9,22 +9,22 @@
 
 |  SUBSYSTEM 1  | subsystem 2 | subsystem 3| 
 | ------------- | ------------- | ------------- | 
-|Spatial | Yes | Yes |
-|Data |  No |No |
-|Material |  Yes| Yes | 
+|Spatial | No | NO |
+|Data |  No | Yes |
+|Material |  Yes | Yes | 
 
 
 |  SUBSYSTEM 2  | subsystem 1 | subsystem 3| 
 | ------------- | ------------- | ------------- | 
-|Spatial |  Yes|No |
-|Data |  No|No |
-|Material |  Yes|No |
+|Spatial | No | Yes |
+|Data | NO | No |
+|Material |  Yes | No |
 
 
 |  SUBSYSTEM 3  | subsystem 2 | subsystem 1| 
 | ------------- | ------------- | ------------- |
-|Spatial |  No| Yes|
-|Data |  No|No |
-|Material |  No | |
+|Spatial | Yes | No |
+|Data |  NO | Yes |
+|Material |  NO | Yes |
 
 
