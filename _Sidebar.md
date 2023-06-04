@@ -71,6 +71,7 @@
     <li><a href=" ">6.1 3D MODELING</a></li>
     <li><a href=" ">6.1 3D MODELING</a></li>
     <li><a href=" ">6.1 3D MODELING</a></li>
+    <li><a href=" ">6.2 CIRCUIT DIAGRAMS</a></li>
   </ul>
 </details>
 
