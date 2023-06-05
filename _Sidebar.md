@@ -68,7 +68,7 @@
 
   <ul style="font-size:20 px;">
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/6.1-3D-models">6.1 3D MODELING</a></li>
-    <li><a href=" ">6.1 3D MODELING</a></li>
+    <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/6.1-3D-2 ">6.1 3D MODELING</a></li>
     <li><a href=" ">6.1 3D MODELING</a></li>
     <li><a href=" ">6.1 3D MODELING</a></li>
     <li><a href="CIRCUIT DIAGRAMS">6.2 CIRCUIT DIAGRAMS</a></li>
