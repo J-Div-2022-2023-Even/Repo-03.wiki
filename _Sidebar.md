@@ -75,6 +75,7 @@
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/FLOWCHART">6.4 FLOWCHART</a></li>
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/6.5-Motor-sizing">6.5 MOTOR SIZING</a></li>
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/6.5-Motor-sizing">6.6 BATTERY SIZING</a></li>
+
   </ul>
 </details>
 
