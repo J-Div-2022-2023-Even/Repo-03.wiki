@@ -21,3 +21,9 @@ Efficient Motor System: The bot is powered by a single DC motor that drives the 
 Compact and Portable: One of the notable advantages of this bot is its compact size, making it easily transportable. Its small footprint allows for convenient storage and transportation, while still maintaining its robust functionality. This feature is particularly advantageous when operating in limited or confined spaces.
 
 Drop Mechanism: The bot incorporates a specialized drop mechanism, enabling it to deliver payloads accurately and reliably. This mechanism ensures controlled release at predetermined positions, making it suitable for applications that require precise payload placement.
+
+## Images of bot.
+//// /////              //////////// //
+## Code:
+[Arduino code](https://github.com/J-Div-2022-2023-Even/Repo-03/files/12024462/New.Text.Document.txt)
+
