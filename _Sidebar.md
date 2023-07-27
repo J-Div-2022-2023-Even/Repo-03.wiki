@@ -83,7 +83,7 @@
   <summary>7. PHYSICAL IMPLEMENTATION  </summary>
 
   <ul style="font-size:20 px;">
-    <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Embodied Energy">7.3 SPRINT 3</a></li>
+    <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/Embodied Energy">7.0 Embodied Energy</a></li>
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/SPRINT-1">7.1 SPRINT 1</a></li>
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/SPRINT-2">7.2 SPRINT 2</a></li>
     <li><a href="https://github.com/J-Div-2022-2023-Even/Repo-03/wiki/SPRINT-3">7.3 SPRINT 3</a></li>
