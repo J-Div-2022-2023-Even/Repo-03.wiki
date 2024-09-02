@@ -22,8 +22,6 @@ Compact and Portable: One of the notable advantages of this bot is its compact s
 
 Drop Mechanism: The bot incorporates a specialized drop mechanism, enabling it to deliver payloads accurately and reliably. This mechanism ensures controlled release at predetermined positions, making it suitable for applications that require precise payload placement.
 
-## Images of bot.
-//// /////              //////////// //
 ## Code:
 [Arduino code](https://github.com/J-Div-2022-2023-Even/Repo-03/files/12024462/New.Text.Document.txt)
 
